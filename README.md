@@ -10,7 +10,7 @@
       <b>repakxtra</b>&nbsp;
       <a href="https://github.com/cablemp5/repak-xtra/releases"><img align="absmiddle" alt="repakxtra downloads" src="https://img.shields.io/github/downloads/cablemp5/repak-xtra/total?style=flat-square&labelColor=111&color=238636&label=downloads&logo=github"/></a><br />
       Marvel Rivals mod manager with loadouts, rendered 3D previews and a mod updater for game patches<br />
-      <a href="https://github.com/cablemp5/repak-xtra"><img width="100%" src="assets/repakxtra.webp" alt="repakxtra: four hero loadouts with rendered 3D previews, and the Mod setup dialog" /></a>
+      <a href="https://github.com/cablemp5/repak-xtra"><img width="100%" src="assets/repakxtra-banner.webp" alt="repakxtra: four hero loadouts with rendered 3D previews, and the Mod setup dialog" /></a>
     </td>
   </tr>
   <tr>
