@@ -1,16 +1,15 @@
 <table width="100%">
   <tr>
-    <td valign="middle">
-      <a href="https://www.linkedin.com/in/caleb-m-collins" title="LinkedIn"><img align="right" width="22" alt="LinkedIn" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"></a>
-      <b>Hey! I'm Caleb 👋</b>&nbsp; CS junior at Virginia Tech, looking for a summer 2027 SWE internship
+    <td>
+      <b>Hey! I'm Caleb 👋</b><br />
+      CS junior at Virginia Tech, looking for a summer 2027 SWE internship
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/cablemp5/repak-xtra/releases"><img align="right" alt="repakxtra downloads" src="https://img.shields.io/github/downloads/cablemp5/repak-xtra/total?style=flat-square&labelColor=111&color=238636&label=downloads&logo=github"/></a>
-      <a href="https://github.com/cablemp5/repak-xtra"><b>repakxtra</b></a><br />
-      <sub>Marvel Rivals mod manager with loadouts, rendered 3D previews and a mod updater for game patches</sub>
-      <br /><br />
+      <b>repakxtra</b>&nbsp;
+      <a href="https://github.com/cablemp5/repak-xtra/releases"><img align="absmiddle" alt="repakxtra downloads" src="https://img.shields.io/github/downloads/cablemp5/repak-xtra/total?style=flat-square&labelColor=111&color=238636&label=downloads&logo=github"/></a><br />
+      Marvel Rivals mod manager with loadouts, rendered 3D previews and a mod updater for game patches<br />
       <a href="https://github.com/cablemp5/repak-xtra"><img width="100%" src="assets/repakxtra.webp" alt="repakxtra: four hero loadouts with rendered 3D previews, and the Mod setup dialog" /></a>
     </td>
   </tr>
