@@ -1,16 +1,13 @@
 <table width="100%">
   <tr>
     <td valign="middle">
-      <a href="https://www.linkedin.com/in/caleb-m-collins" title="LinkedIn"><img align="right" width="26" alt="LinkedIn" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"></a>
-      <b>Hey! I'm Caleb 👋</b><br />
-      <sub>CS junior at Virginia Tech, looking for a software engineering internship for summer 2027.</sub>
+      <a href="https://www.linkedin.com/in/caleb-m-collins" title="LinkedIn"><img align="right" width="22" alt="LinkedIn" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"></a>
+      <b>Hey! I'm Caleb 👋</b>&nbsp; CS junior at Virginia Tech, looking for a summer 2027 SWE internship
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com/cablemp5/repak-xtra"><img width="32.5%" src="assets/panthers.webp" alt="repakxtra: two Black Panther loadouts with rendered 3D previews" /></a>
-      <a href="https://github.com/cablemp5/repak-xtra"><img width="32.5%" src="assets/heroes.webp" alt="repakxtra: two more hero loadouts with rendered 3D previews" /></a>
-      <a href="https://github.com/cablemp5/repak-xtra"><img width="32.5%" src="assets/setup.webp" alt="repakxtra: Mod setup with the signature bypass, Project Galacta and the preview kit" /></a>
+      <a href="https://github.com/cablemp5/repak-xtra"><img width="100%" src="assets/repakxtra.webp" alt="repakxtra: four hero loadouts with rendered 3D previews, and the Mod setup dialog" /></a>
       <br />
       <sub><a href="https://github.com/cablemp5/repak-xtra"><b>repakxtra</b></a>: a Marvel Rivals mod manager with loadouts, rendered 3D previews and a mod updater for game patches</sub>
     </td>
